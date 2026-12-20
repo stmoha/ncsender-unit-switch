@@ -1,0 +1,34 @@
+{
+  "name": "ncsender-unit-switch",
+  "version": "0.1.0",
+  "description": "The unit beside a field as a button, for ncSender plugins: speeds in in/min, in/s, mm/s or mm/min and lengths in inches or mm, whatever units the machine uses",
+  "type": "module",
+  "main": "./dist/unit-switch.cjs",
+  "module": "./src/unit-switch.js",
+  "exports": {
+    ".": {
+      "import": "./src/unit-switch.js",
+      "require": "./dist/unit-switch.cjs"
+    },
+    "./global": "./dist/unit-switch.global.js"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test tests/*.test.cjs"
+  },
+  "author": "stmoha",
+  "license": "GPL-3.0",
+  "keywords": [
+    "ncsender",
+    "cnc",
+    "units",
+    "inches",
+    "metric"
+  ]
+}
